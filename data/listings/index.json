@@ -876,6 +876,18 @@
     "status": "hidden"
   },
   {
+    "id": "lst_sq2dd1bd88a5ee079f",
+    "title": "Coleus Velvet - 1x Mini Plug Plant - Vibrant Foliage",
+    "priceCents": 699,
+    "currency": "gbp",
+    "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/5b309f45cbe3d9ae6d419cd1813bb0687dc0b9a6/original.png",
+    "category": "Plug Plants",
+    "quantity": 1,
+    "squareItemId": "2IMFEWNPCLYK4FAY7XSKRBHK",
+    "createdAt": "2026-12-03T15:17:56.1Z",
+    "status": "active"
+  },
+  {
     "id": "lst_sqc533b5f8f21a2ef7",
     "title": "Coleus Velvet - 2x Mini Plug Plants - Vibrant Foliage",
     "priceCents": 699,
@@ -1148,6 +1160,18 @@
     "soldAt": "2026-07-12T17:43:43.000Z"
   },
   {
+    "id": "lst_sqf6aab87c867d7822",
+    "title": "Gibasis Callisto - 1x Mini Plug Plant - Rare Purple Trailing Plant",
+    "priceCents": 699,
+    "currency": "gbp",
+    "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/92b4eb1455fcac4b242dacff6ae1d60774b015f6/original.png",
+    "category": "Plug Plants",
+    "quantity": 1,
+    "squareItemId": "PTQX6IO5VSCHENF5TLDCMF3T",
+    "createdAt": "2026-12-03T15:17:36.352Z",
+    "status": "active"
+  },
+  {
     "id": "lst_sq9ccf18e92c817502",
     "title": "Gibasis Callisto - 2x Mini Plug Plants - Rare Purple Trailing Plant",
     "priceCents": 699,
@@ -1224,6 +1248,18 @@
     "createdAt": "2026-05-25T17:03:00.871Z",
     "status": "sold",
     "soldAt": "2026-07-12T17:43:43.000Z"
+  },
+  {
+    "id": "lst_sqe083560fd18ed3f0",
+    "title": "Gynura Purple Passion - 1x Mini Plug Plant - Velvety Purple Foliage",
+    "priceCents": 699,
+    "currency": "gbp",
+    "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/ff9bb3dfcc85bddbcfb9d71a409ece4bc14c2e61/original.png",
+    "category": "Plug Plants",
+    "quantity": 1,
+    "squareItemId": "R4DGBIQXL3V4QQVMFCW5B5MS",
+    "createdAt": "2026-12-03T15:18:59.495Z",
+    "status": "active"
   },
   {
     "id": "lst_sqdc7464a1482df440",
@@ -1480,6 +1516,18 @@
     "createdAt": "2026-04-26T18:26:44.439Z",
     "status": "sold",
     "soldAt": "2026-07-12T17:43:43.000Z"
+  },
+  {
+    "id": "lst_sq7ce0ff1c8752c0cc",
+    "title": "New Hurricane Coleus - 1x Mini Plug Plant - Rare Variety",
+    "priceCents": 699,
+    "currency": "gbp",
+    "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/2c872adfb4c99193a28f31618a72697d67c64319/original.png",
+    "category": "Plug Plants",
+    "quantity": 1,
+    "squareItemId": "I2HKXNF2PTUXQJLR2OQZOYRJ",
+    "createdAt": "2026-12-03T15:18:24.168Z",
+    "status": "active"
   },
   {
     "id": "lst_sq44a8b376c3ed1a85",
@@ -2137,6 +2185,18 @@
     "createdAt": "2026-04-26T18:26:47.822Z",
     "status": "sold",
     "soldAt": "2026-11-27T14:36:14.037Z"
+  },
+  {
+    "id": "lst_sqb11d52d32c6ee34d",
+    "title": "Rhipsalis Pilocarpa - 2x Mini Plug Plants - Hairy Mistletoe Cactus",
+    "priceCents": 699,
+    "currency": "gbp",
+    "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/7a302be03474575e016ef6aba23290f321ba7d4a/original.png",
+    "category": "Plug Plants",
+    "quantity": 2,
+    "squareItemId": "H7YQZQ5ZIT4VFB2OKUVEQLQZ",
+    "createdAt": "2026-12-03T15:18:41.365Z",
+    "status": "active"
   },
   {
     "id": "lst_sqbb1738bb43a7ad11",
