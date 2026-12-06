@@ -859,7 +859,7 @@
     "currency": "gbp",
     "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/eeb8ff098a2b45aa0a44561e2b3be8d7d81d6ab1/original.png",
     "category": "Plug Plants",
-    "quantity": 5,
+    "quantity": 4,
     "squareItemId": "WT6YD5K2OCORJ67DQ6WLMBJA",
     "createdAt": "2026-05-04T18:44:19.55Z",
     "status": "active"
@@ -2194,7 +2194,7 @@
     "currency": "gbp",
     "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/7a302be03474575e016ef6aba23290f321ba7d4a/original.png",
     "category": "Plug Plants",
-    "quantity": 2,
+    "quantity": 1,
     "squareItemId": "H7YQZQ5ZIT4VFB2OKUVEQLQZ",
     "createdAt": "2026-12-03T15:18:41.365Z",
     "status": "active"
