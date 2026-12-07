@@ -821,10 +821,11 @@
     "currency": "gbp",
     "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/3397a99289f57a772d8e96302895e086f4a6c405/original.png",
     "category": "Plug Plants",
-    "quantity": 1,
+    "quantity": 0,
     "squareItemId": "TRQ7J6D5UZXNJFKE5E3O74LX",
     "createdAt": "2026-10-28T17:43:59.769Z",
-    "status": "active"
+    "status": "sold",
+    "soldAt": "2026-12-07T17:30:56.540Z"
   },
   {
     "id": "lst_sq64267eb76be000fe",
