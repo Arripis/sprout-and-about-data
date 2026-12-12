@@ -487,10 +487,11 @@
     "currency": "gbp",
     "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/425b4b5000f34473572338676fa1e7d4b3edc067/original.png",
     "category": "Plug Plants",
-    "quantity": 1,
+    "quantity": 0,
     "squareItemId": "PXKDFMGL346ZS6TTKOF5IJ5R",
     "createdAt": "2026-11-09T22:30:35.179Z",
-    "status": "active"
+    "status": "sold",
+    "soldAt": "2026-12-12T22:40:51.578Z"
   },
   {
     "id": "lst_sq634b78109cada0c5",
@@ -551,10 +552,11 @@
     "currency": "gbp",
     "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/a2cac3d2cbf24f0f996c7a86cff34427ac6c00f5/original.jpeg",
     "category": "Plug Plants",
-    "quantity": 3,
+    "quantity": 0,
     "squareItemId": "A76YZSMQD3NH7E5WSGHQZQZ3",
     "createdAt": "2026-05-29T04:25:09.427Z",
-    "status": "active"
+    "status": "sold",
+    "soldAt": "2026-12-12T22:40:51.578Z"
   },
   {
     "id": "lst_sq70271ee45980444b",
@@ -615,10 +617,11 @@
     "currency": "gbp",
     "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/f0131e29ceb019108139c6fb07fc5271f280d71a/original.png",
     "category": "Plug Plants",
-    "quantity": 2,
+    "quantity": 0,
     "squareItemId": "XSC3ALD2CCPDVDTP5LDMXQFK",
     "createdAt": "2026-11-09T22:33:05.404Z",
-    "status": "active"
+    "status": "sold",
+    "soldAt": "2026-12-12T22:40:51.578Z"
   },
   {
     "id": "lst_sqc28d00d4cdb193cc",
@@ -757,10 +760,11 @@
     "currency": "gbp",
     "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/cc1b66fcb55911ea759407d54574c0fe209bf9e4/original.png",
     "category": "Plug Plants",
-    "quantity": 1,
+    "quantity": 0,
     "squareItemId": "AMFPUMEPEIE7JLCDOEIFAAOB",
     "createdAt": "2026-11-09T22:31:45.35Z",
-    "status": "active"
+    "status": "sold",
+    "soldAt": "2026-12-12T22:40:51.578Z"
   },
   {
     "id": "lst_sq449d092f4622d055",
@@ -860,10 +864,11 @@
     "currency": "gbp",
     "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/eeb8ff098a2b45aa0a44561e2b3be8d7d81d6ab1/original.png",
     "category": "Plug Plants",
-    "quantity": 1,
+    "quantity": 0,
     "squareItemId": "WT6YD5K2OCORJ67DQ6WLMBJA",
     "createdAt": "2026-05-04T18:44:19.55Z",
-    "status": "active"
+    "status": "sold",
+    "soldAt": "2026-12-12T22:40:51.578Z"
   },
   {
     "id": "lst_sqfd2d1e5553fe2a0a",
@@ -884,10 +889,11 @@
     "currency": "gbp",
     "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/5b309f45cbe3d9ae6d419cd1813bb0687dc0b9a6/original.png",
     "category": "Plug Plants",
-    "quantity": 1,
+    "quantity": 0,
     "squareItemId": "2IMFEWNPCLYK4FAY7XSKRBHK",
     "createdAt": "2026-12-03T15:17:56.1Z",
-    "status": "active"
+    "status": "sold",
+    "soldAt": "2026-12-12T22:40:51.578Z"
   },
   {
     "id": "lst_sqc533b5f8f21a2ef7",
@@ -1078,10 +1084,11 @@
     "currency": "gbp",
     "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/4c0aca6f72ac5fc2335797dca6532a5acd68da9f/original.png",
     "category": "Plug Plants",
-    "quantity": 4,
+    "quantity": 0,
     "squareItemId": "GR6J6YGIQPPJT6DLWRR5FMIB",
     "createdAt": "2026-11-09T22:29:49.953Z",
-    "status": "active"
+    "status": "sold",
+    "soldAt": "2026-12-12T22:40:51.578Z"
   },
   {
     "id": "lst_sqce88af5a143a33d4",
@@ -1168,10 +1175,11 @@
     "currency": "gbp",
     "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/92b4eb1455fcac4b242dacff6ae1d60774b015f6/original.png",
     "category": "Plug Plants",
-    "quantity": 1,
+    "quantity": 0,
     "squareItemId": "PTQX6IO5VSCHENF5TLDCMF3T",
     "createdAt": "2026-12-03T15:17:36.352Z",
-    "status": "active"
+    "status": "sold",
+    "soldAt": "2026-12-12T22:40:51.578Z"
   },
   {
     "id": "lst_sq9ccf18e92c817502",
@@ -1258,10 +1266,11 @@
     "currency": "gbp",
     "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/ff9bb3dfcc85bddbcfb9d71a409ece4bc14c2e61/original.png",
     "category": "Plug Plants",
-    "quantity": 1,
+    "quantity": 0,
     "squareItemId": "R4DGBIQXL3V4QQVMFCW5B5MS",
     "createdAt": "2026-12-03T15:18:59.495Z",
-    "status": "active"
+    "status": "sold",
+    "soldAt": "2026-12-12T22:40:51.578Z"
   },
   {
     "id": "lst_sqdc7464a1482df440",
@@ -1283,10 +1292,11 @@
     "currency": "gbp",
     "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/d21dfd2bc83319882a39e6048db3da7eec54aab2/original.jpeg",
     "category": "Plug Plants",
-    "quantity": 1,
+    "quantity": 0,
     "squareItemId": "YD2KCP7S22RDNJB7VZ2KJGA6",
     "createdAt": "2026-07-08T20:56:18.758Z",
-    "status": "active"
+    "status": "sold",
+    "soldAt": "2026-12-12T22:40:51.578Z"
   },
   {
     "id": "lst_sqbafbc917142d30e6",
@@ -1308,10 +1318,11 @@
     "currency": "gbp",
     "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/2c90890a34c30f2854c92db546e41adb0ac1d857/original.png",
     "category": "Plug Plants",
-    "quantity": 2,
+    "quantity": 0,
     "squareItemId": "DZIAOZW4DFQYPQLWILGMLYIL",
     "createdAt": "2026-11-09T22:33:23.144Z",
-    "status": "active"
+    "status": "sold",
+    "soldAt": "2026-12-12T22:40:51.578Z"
   },
   {
     "id": "lst_sq0163ea751daf294d",
@@ -1489,10 +1500,11 @@
     "currency": "gbp",
     "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/798df24e4a7f0a0a9882b610043dae30a16b6a56/original.jpeg",
     "category": "Plug Plants",
-    "quantity": 1,
+    "quantity": 0,
     "squareItemId": "JDFPYBOBILBKBW2F3NCR7NDL",
     "createdAt": "2026-04-26T18:26:45.774Z",
-    "status": "active"
+    "status": "sold",
+    "soldAt": "2026-12-12T22:40:51.578Z"
   },
   {
     "id": "lst_sq4d169306c1a00b86",
@@ -1527,10 +1539,11 @@
     "currency": "gbp",
     "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/2c872adfb4c99193a28f31618a72697d67c64319/original.png",
     "category": "Plug Plants",
-    "quantity": 1,
+    "quantity": 0,
     "squareItemId": "I2HKXNF2PTUXQJLR2OQZOYRJ",
     "createdAt": "2026-12-03T15:18:24.168Z",
-    "status": "active"
+    "status": "sold",
+    "soldAt": "2026-12-12T22:40:51.578Z"
   },
   {
     "id": "lst_sq44a8b376c3ed1a85",
@@ -2120,10 +2133,11 @@
     "currency": "gbp",
     "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/6e15b12647663930ca33554a46adad17c28b81b3/original.jpeg",
     "category": "Plug Plants",
-    "quantity": 3,
+    "quantity": 0,
     "squareItemId": "YMO4ONFDAZM5SWI2XV43A6OG",
     "createdAt": "2026-11-09T23:01:08.402Z",
-    "status": "active"
+    "status": "sold",
+    "soldAt": "2026-12-12T22:40:51.578Z"
   },
   {
     "id": "lst_sqf8ab03df745456f9",
@@ -2422,10 +2436,11 @@
     "currency": "gbp",
     "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/3cbaa34698e5774373d86309f64eb14b654afa02/original.jpeg",
     "category": "Plug Plants",
-    "quantity": 1,
+    "quantity": 0,
     "squareItemId": "7QGOAKNF6GFBDLWGLP6BXRSF",
     "createdAt": "2026-07-04T16:49:16.757Z",
-    "status": "active"
+    "status": "sold",
+    "soldAt": "2026-12-12T22:40:51.578Z"
   },
   {
     "id": "lst_sq498e2fcc20bfe5c0",
@@ -2983,10 +2998,11 @@
     "currency": "gbp",
     "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/c23e9159c0bed4dc2dd40e25722a0a389018fc3f/original.jpeg",
     "category": "Plug Plants",
-    "quantity": 1,
+    "quantity": 0,
     "squareItemId": "CONZG6FGYQFIZSNXE2HNS2GF",
     "createdAt": "2026-11-09T23:01:17.898Z",
-    "status": "active"
+    "status": "sold",
+    "soldAt": "2026-12-12T22:40:51.578Z"
   },
   {
     "id": "lst_sqb3475b2487528256",
