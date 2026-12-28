@@ -691,7 +691,7 @@
     "currency": "gbp",
     "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/dfec49478b29c35a3c1b46b367a837031198bb46/original.png",
     "category": "Plug Plants",
-    "quantity": 2,
+    "quantity": 1,
     "squareItemId": "EGCCZD4R2SM6OAWRYIW4XZPS",
     "createdAt": "2026-11-09T22:30:15.912Z",
     "status": "active"
@@ -741,10 +741,11 @@
     "currency": "gbp",
     "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/5778ad96f3d5278aefddb64c3d1ee619b42495fc/original.png",
     "category": "Plug Plants",
-    "quantity": 1,
+    "quantity": 0,
     "squareItemId": "TNLDRALPWPMBRAU7NSTOVI72",
     "createdAt": "2026-11-09T22:30:59.456Z",
-    "status": "active"
+    "status": "sold",
+    "soldAt": "2026-12-28T18:50:56.883Z"
   },
   {
     "id": "lst_sq555d211adc054c82",
@@ -1293,7 +1294,7 @@
     "currency": "gbp",
     "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/d21dfd2bc83319882a39e6048db3da7eec54aab2/original.jpeg",
     "category": "Plug Plants",
-    "quantity": 3,
+    "quantity": 2,
     "squareItemId": "YD2KCP7S22RDNJB7VZ2KJGA6",
     "createdAt": "2026-07-08T20:56:18.758Z",
     "status": "active"
