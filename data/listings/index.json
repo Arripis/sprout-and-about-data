@@ -723,6 +723,18 @@
     "soldAt": "2026-07-12T17:43:43.000Z"
   },
   {
+    "id": "lst_sqda854c9805ae2349",
+    "title": "Chameleon Coleus - 1x Mini Plug Plant - Lime Green Leaves with Burgundy Edges",
+    "priceCents": 699,
+    "currency": "gbp",
+    "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/2388e712671f005f55ed5189a87e152f09c71965/original.png",
+    "category": "Plug Plants",
+    "quantity": 1,
+    "squareItemId": "HE4YGBEITKJ3HNKK2SSI3SDF",
+    "createdAt": "2026-12-28T17:41:44.197Z",
+    "status": "active"
+  },
+  {
     "id": "lst_sqf19168ea08219055",
     "title": "China Rose Coleus - 1x Mini Plug Plant - Vibrant Ornamental Foliage",
     "priceCents": 699,
@@ -1363,18 +1375,6 @@
     "soldAt": "2026-07-12T17:43:43.000Z"
   },
   {
-    "id": "lst_sqe35512896dd2ab87",
-    "title": "Kong Salmon Pink Coleus - 1x Mini Plug Plant - Giant Foliage Shade Plant",
-    "priceCents": 699,
-    "currency": "gbp",
-    "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/c02d327cac7dc10030a00523ef2a73f5da90c3c9/original.jpeg",
-    "category": "Plug Plants",
-    "quantity": 1,
-    "squareItemId": "SF4CA6NGU7ELVAJAERRXD7OT",
-    "createdAt": "2026-12-28T17:40:26.844Z",
-    "status": "active"
-  },
-  {
     "id": "lst_sq44baa3f1e9ce0538",
     "title": "Kong Salmon Pink Coleus - 2x Mini Plug Plant - Rare Unusual Pink Coleus",
     "priceCents": 749,
@@ -1410,6 +1410,18 @@
     "quantity": 1,
     "squareItemId": "BZUOBNRFYYNJUJNYF2RFCMN4",
     "createdAt": "2026-12-28T17:40:04.446Z",
+    "status": "active"
+  },
+  {
+    "id": "lst_sq6927a9a233e0a59d",
+    "title": "Lemon Chiffon Coleus - 1x Mini Plug Plant - Vibrant Foliage Variety",
+    "priceCents": 699,
+    "currency": "gbp",
+    "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/8f45b193b12bb938df6f36b7da91e426ef1ba4d0/original.png",
+    "category": "Plug Plants",
+    "quantity": 1,
+    "squareItemId": "6QH2F4LYOCARF37PRUAX5PJL",
+    "createdAt": "2026-12-28T17:41:25.663Z",
     "status": "active"
   },
   {
@@ -2311,6 +2323,18 @@
     "status": "hidden"
   },
   {
+    "id": "lst_sqe35512896dd2ab87",
+    "title": "Salmon Pink Coleus - 1x Mini Plug Plant - Giant Foliage Shade Plant",
+    "priceCents": 699,
+    "currency": "gbp",
+    "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/c02d327cac7dc10030a00523ef2a73f5da90c3c9/original.jpeg",
+    "category": "Plug Plants",
+    "quantity": 1,
+    "squareItemId": "SF4CA6NGU7ELVAJAERRXD7OT",
+    "createdAt": "2026-12-28T17:40:26.844Z",
+    "status": "active"
+  },
+  {
     "id": "lst_sq7151149b1d572b3e",
     "title": "Salonia - Antoninianus - SALONINA AVG - Roman Coin - IVNO CONSERVAT - Billion",
     "priceCents": 1000,
@@ -2813,6 +2837,18 @@
     "createdAt": "2026-04-26T18:26:46.448Z",
     "status": "sold",
     "soldAt": "2026-07-12T17:43:43.000Z"
+  },
+  {
+    "id": "lst_sq1a31bc5639007d76",
+    "title": "Tradescantia Zebrina Red Stripe - 1x Mini Plug Plant - Trailing Houseplant",
+    "priceCents": 699,
+    "currency": "gbp",
+    "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/55103dfe62870aa3d80fcc3e57e5aee19f962eb1/original.png",
+    "category": "Plug Plants",
+    "quantity": 1,
+    "squareItemId": "FCR3H6B77URQSMZPMJ3QOPR7",
+    "createdAt": "2026-12-28T17:41:03.57Z",
+    "status": "active"
   },
   {
     "id": "lst_sq586197cc26d43b07",
