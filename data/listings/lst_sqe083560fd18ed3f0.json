@@ -11,8 +11,9 @@
   ],
   "seller": "Sprout & About",
   "createdAt": "2026-12-03T15:18:59.495Z",
-  "status": "active",
-  "quantity": 5,
+  "status": "sold",
+  "soldAt": "2026-12-29T19:35:18.835Z",
+  "quantity": 0,
   "squareId": "JJZL7I4NYOV3C2HBUF64TKRY",
   "squareItemId": "R4DGBIQXL3V4QQVMFCW5B5MS",
   "category": "Plug Plants"
